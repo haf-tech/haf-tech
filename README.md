@@ -1,48 +1,41 @@
+### 👋 Hi, I'm Hafid
 
-<!--
-**haf-tech/haf-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I help regulated enterprises in DACH and Europe run and transform to (agentic) platforms and AI-led software delivery on-prem, hybrid and sovereign, and keep them compliant in production.**
 
-Here are some ideas to get you started:
+Principal Architect and Forward Deployed Architect at IBM, Technical Lead Red Hat Services DACH, Red Hat Certified Architect (RHCA). I work with teams across different industries, where "move fast" and "stay compliant" have to hold at the same time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧭 What I work on
 
-### 👋 About me
+My current connected topics
 
-Architect, Developer, Consultant...all the roles to successfully realize an IT project from the idea to the smooth operation.
-Working as Principal Architect, with one specialisation as Red Hat Certified Architect, advising and supporting to build, modernize and transform workloads/applications into the cloud and on the other hand as GenAI Advocate helping to understand and adopt GenAI in SDLC or modernization aspects.
-The most important part however is, never stop learning!
+| | Topic | The point I make |
+| :-- | :-- | :-- |
+| 1 | **Platform modernization** (hybrid & on-prem) | Modernizing in a regulated setting is an architecture and risk decision, not a lift-and-shift. Red Hat OpenShift, GitOps, legacy and platform modernization. Establish integrated and consumer-ready platforms. |
+| 2 | **Platforms for agentic solutions** | Agents need identity, guardrails, policy and observability. A copilot in the editor is not that. From skills, agents, MCPs, marketplaces and control plane - all are relevant for an enterprise-grade AI/agentic platform. |
+| 3 | **AI-led SDLC/PDLC** | Adopting assistants is not the transformation. Process, operating model and skills have to change, or the bottleneck only moves into review, testing and security. |
+| 4 | **Regulatory workloads** | Compliance is built into platform and delivery. BSI C5, DORA, NIS2, EU AI Act, digital sovereignty as a spectrum of controls. |
 
-I am interested in all topics in the surrounding area of
+### 📌 Start here
 
-* Architecture
-* Microservices
-* Cloud-Native, Kubernetes-Native
-* GitOps, (Secure) Software Supply Chain
-* Cloud and Hybrid Cloud in general, Kubernetes, Openshift and IBM Cloud in specific
-* Automation
-* GenAI
-* Programming, Tech Stacks, SDLC in general
+* 📖 **Blog:** [my.center-of.info](https://my.center-of.info), articles on current topics around agentic platforms, context and harness engineering, and AI-led delivery
+* 📄 **Publication:** [Digital Sovereignty in the DACH region, (2026)](https://ibm.ent.box.com/v/DigitalSovereigntyDACH)
+* 💼 **Business:** [LinkedIn](https://www.linkedin.com/in/hafid-haddouti)
 
 ### 💬 Ask me about
-* Kubernetes
-* OpenShift, Hybrid Cloud, IBM Cloud
-* Cloud Native Development
-* Microservices
-* GitOps, Secured Software Supply Chain
-* Automation
-* and all the other topics related from the repositories and articles
 
-### 📫 Good to know:
+Agentic platforms - GitOps and secure software supply chain - AI-assisted engineering in regulated teams - Sovereign and on-prem platform design - Legacy modernization - Red Hat ecosystem
 
-* <https://my.center-of.info>
-* <https://www.linkedin.com/in/hafid-haddouti>
-* <https://sessionize.com/Hafid-Haddouti/>
-* <https://developer.ibm.com/profiles/hafid.haddouti/>
+### 🏅 Credentials
+
+RHCA - Red Hat Certified Specialist in OpenShift AI - Red Hat Certified Specialist in OpenShift Automation and Integration - SAFe 6 Agilist - IBM Level 3 Thought Leader Architect - Member of the IBM Academy of Technology
+
+[All badges on Credly](https://www.credly.com/users/hafid-haddouti/badges)
+
+### 📫 Connect
+
+* [LinkedIn](https://www.linkedin.com/in/hafid-haddouti)
+* [Blog](https://my.center-of.info)
+
+### 💡 Disclaimer
+
+Views are my own.
