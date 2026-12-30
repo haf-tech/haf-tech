@@ -43,5 +43,6 @@ I am interested in all topics in the surrounding area of
 ### 📫 Good to know:
 
 * <https://my.center-of.info>
+* <https://www.linkedin.com/in/hafid-haddouti>
 * <https://sessionize.com/Hafid-Haddouti/>
 * <https://developer.ibm.com/profiles/hafid.haddouti/>
